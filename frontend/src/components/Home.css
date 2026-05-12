@@ -1,0 +1,304 @@
+.home {
+    width: 100%;
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    gap: 22px;
+    padding: 24px;
+    background: transparent;
+}
+
+.home .home-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px;
+    border-radius: 28px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 22px 60px rgba(0, 0, 0, 0.18);
+}
+
+.home .home-header img {
+    width: 140px;
+    height: auto;
+}
+
+.home .home-header .info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #e5f3ff;
+    font-size: 15px;
+}
+
+.home .home-header .info img {
+    width: 34px;
+    height: 34px;
+    padding: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.home .home-header .info img:hover {
+    transform: scale(1.05);
+    background: rgba(255, 255, 255, 0.14);
+}
+
+.home .home-workspace {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 24px;
+}
+
+.home .home-workspace .home-menus {
+    padding: 18px;
+    border-radius: 28px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+    overflow: auto;
+}
+
+.home .home-workspace .home-menus ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+}
+
+.home .home-workspace .home-menus ul li {
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 18px;
+    color: #cbd5ff;
+    font-size: 15px;
+    font-weight: 800;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.home .home-workspace .home-menus ul li:hover {
+    background: rgba(56, 189, 248, 0.18);
+    cursor: pointer;
+    transform: translateX(2px);
+}
+
+.home .home-workspace .home-menus ul li.active {
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(59, 130, 246, 0.18));
+    color: #eef2ff;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.home .home-workspace .home-menus ul li img {
+    width: 20px;
+    height: auto;
+    filter: brightness(1.1);
+}
+
+.home .home-workspace .home-content {
+    padding: 28px;
+    border-radius: 32px;
+    background: linear-gradient(180deg, rgba(6, 17, 42, 0.96), rgba(8, 19, 57, 0.96));
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 28px 80px rgba(1, 7, 27, 0.32);
+    overflow: auto;
+}
+
+.home .home-workspace .home-content .content-title {
+    margin-bottom: 18px;
+    color: #dbeafe;
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+}
+
+.roles-workspace {
+    display: grid;
+    gap: 22px;
+}
+.role-header-card{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    border-radius: 28px;
+    border: 1px solid rgba(56, 189, 248, 0.22);
+    background: rgba(56, 189, 248, 0.06);
+}
+
+.role-header-card img{
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    object-fit: cover;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 14px;
+}
+
+.role-header-card h3{
+    margin: 0;
+    color: #e0f2fe;
+    font-size: 1.28rem;
+}
+
+.role-header-card p{
+    margin: 6px 0 0;
+    color: #cbd5ff;
+    font-size: 0.96rem;
+    line-height: 1.65;
+    max-width: 540px;
+}
+.role-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 24px;
+    border-radius: 26px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.role-panel label {
+    color: #bfdbfe;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.role-panel input,
+.role-panel select {
+    width: 100%;
+    min-height: 44px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.06);
+    color: #eef2ff;
+    padding: 12px 14px;
+}
+
+.role-panel select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+.role-panel button {
+    width: min(180px, 100%);
+    max-width: 240px;
+    border: none;
+    border-radius: 18px;
+    padding: 0 22px;
+    min-height: 48px;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    color: #020617;
+    font-weight: 900;
+    box-shadow: 0 12px 28px rgba(56, 189, 248, 0.22);
+    cursor: pointer;
+    transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.role-panel button:hover {
+    filter: brightness(1.02);
+    transform: translateY(-1px);
+}
+
+.compact-panel {
+    min-height: 100px;
+}
+
+.menu-panel {
+    min-height: 112px;
+}
+
+.mapping-panel {
+    display: grid;
+    gap: 18px;
+}
+
+.mapping-control {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.mapping-list {
+    display: grid;
+    gap: 12px;
+}
+
+.mapping-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 16px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.04);
+    color: #cbd5ff;
+    font-weight: 800;
+}
+
+.mapping-item input {
+    width: 24px;
+    height: 24px;
+    accent-color: #38bdf8;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.mapping-panel .mapping-add {
+    align-self: flex-end;
+    margin: 0;
+}
+
+.content-placeholder {
+    min-height: calc(100% - 24px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #cbd5ff;
+    font-size: 18pt;
+    font-weight: 900;
+}
+
+.home .home-footer {
+    padding: 16px 0;
+    color: #8b9dc7;
+    text-align: center;
+    font-size: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 900px) {
+    .home .home-workspace {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .home {
+        padding: 18px;
+    }
+
+    .home .home-header,
+    .home .home-content,
+    .home .home-menus {
+        padding: 20px;
+    }
+
+    .home .home-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+    }
+
+    .home .home-menus ul li {
+        font-size: 14px;
+    }
+}
+
